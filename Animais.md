@@ -11,4 +11,5 @@ Imagine um macaco convivendo e aprendendo com um humano.
 Filhotes coniformes e felinos crescendo juntos.
 Mamíferos aprendendo a nadar juto com os peixes.
 Ungulados com marsupiais.
+pássaros convivendo com muitos lagartos.
 Tudo isso com exercícios para que desenvolvam, e os humanos também aprendam com seu comportamento.
