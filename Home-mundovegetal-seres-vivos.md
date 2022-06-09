@@ -1,0 +1,2 @@
+Welcome to the biomundo wiki!
+Somos cerca de 1,3 milhão de espécies conhecidas de animais. Entretanto pesquisadores acreditam que esse número seja muito maior, atingindo mais de 10 milhões de espécies. São infinitos vegetais. Insetos. E uma variedade de seres vivos.
